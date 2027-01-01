@@ -1,0 +1,8 @@
+{
+  "name": "الجبس المغربي — موسوعة وأرشيف",
+  "description": "موقع بحثي وأرشيف فوتوغرافي موثق للتعريف بفن الجبس المغربي المنقوش، تاريخه عبر الدول المغربية، أنواعه وتقنياته، أدوات المعلم، وأبرز معالمه التاريخية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
